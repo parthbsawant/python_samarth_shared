@@ -19,6 +19,7 @@ print("------------------------------------")
 print(car1.colour)
 print(car2.colour)
 
-
+#A constructor allows us to create the object and also pass the 
+# values while creating the object itslef
 
 
