@@ -18,3 +18,5 @@ peek(stack)
 print(stack)
 print(len(stack))
 print("-------------------------------------")
+
+
