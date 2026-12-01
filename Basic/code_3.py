@@ -21,22 +21,66 @@ class Student:
             self.marks = new_marks
         else:    
             print("Invalid marks!!")
+
+    #Business Logic Implementation
+    def calculate_grade(self):
+        if self.marks >= 0 and self.marks <=30:
+            print("Grade : D")
+        elif self.marks > 30 and self.marks <= 50:
+            print("Grade : C")
+        elif self.marks > 50 and self.marks <= 70:
+            print("Grade : B")
+        elif self.marks > 70 and self.marks <= 90:
+            print("Grade : A")
+        elif self.marks > 90 and self.marks <= 100:
+            print("Grade : A+")
+        else:
+            print("Invalid Marks!!")
     
 student1 = Student("12","Samarth","10th", 120)
 student2 = Student("13", "Parth", "12th", 10)
 
-print(student1.name)
-print(student1.roll_number)
-print(student1.std)
-print(student1.marks)
-print(student1.get_marks())
-student1.set_marks(90)
-print(student1.marks)
+student1.calculate_grade()
+student2.calculate_grade()
 
-print("-------------------------------------")
-print(student2.name)
-print(student2.roll_number)
-print(student2.std)
-print(student2.marks)
-print(student2.get_marks())
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# print(student1.name)
+# print(student1.roll_number)
+# print(student1.std)
+# print(student1.marks)
+# print(student1.get_marks())
+# student1.set_marks(90)
+# print(student1.marks)
+
+# print("-------------------------------------")
+# print(student2.name)
+# print(student2.roll_number)
+# print(student2.std)
+# print(student2.marks)
+# print(student2.get_marks())
 
