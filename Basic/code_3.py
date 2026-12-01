@@ -13,7 +13,7 @@ class Student:
     #getter
     def get_marks(self):
         return self.marks
-    #setter
+    # setter
     def set_marks(self, new_marks):
         if self.marks <= 0 and self.marks >= 100:
             print("Existing Marks are invalid")
@@ -38,7 +38,31 @@ class Student:
             print("Invalid Marks!!")
     
 student1 = Student("12","Samarth","10th", 120)
+
+try: 
+    student1.set_marks(90)
+
+except Exception as e:
+    print("Error : Invalid Marks", e)
+
+finally:
+    print("Marks Validation Completed")
+
+
+print("Current Marks:", student1.get_marks())
+
 student2 = Student("13", "Parth", "12th", 10)
+
+try:
+    student2.set_marks(80)
+
+except Exception as e:
+    print("Error : Invalid Marks", e)
+
+finally:
+    print("Marks Validation Completed")
+
+print("Current Marks:", student2.get_marks())
 
 student1.calculate_grade()
 student2.calculate_grade()
