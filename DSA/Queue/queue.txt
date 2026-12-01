@@ -1,0 +1,10 @@
+Queue --> Works on FIFO Principle --> First in First Out
+Operations which can be performed :
+1. enqueue() : Insert an element from the rear
+2. dequeue() : Remove an element from the front
+3. front() : View the element at the front
+4. rear() : View the element at the back
+5. is_empty() : Check if the queue is empty or not
+6. display() : Display the queue elements
+
+

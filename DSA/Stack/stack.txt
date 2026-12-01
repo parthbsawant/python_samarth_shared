@@ -1,0 +1,18 @@
+Stack : Linear Data Structure
+Follows LIFO (Last in, First Out) Priciple
+
+Operations that can be performed : 
+1. push() --> Add an element at the top
+2. pop() --> Remove the top element
+3. peek() --> View the top element without removing it
+4. is_empty() --> Check whether the stack is is_empty
+
+Stack is implemented using Python List
+
+What are python lists? --> []
+--> Lists is a data structure in python which allows user to store data
+in continuous and contiguous manner (one after the other)
+--> Lists are mutable in nature (add, update, delete)
+
+
+
