@@ -6,16 +6,36 @@
 # 3. Display a success message.
 # 4. Display the updated Queue.
 
+# queue = []
+
+# def enqueue(queue, element):
+#     queue.append(element)
+
+# enqueue(10)
+# print(queue)
+# enqueue(20)
+# print(queue)
+# enqueue(30)
+# print(queue)
+# enqueue(40)
+# print(queue)
+
+
 queue = []
 
-def enqueue(queue, element):
+def push(queue, element):
     queue.append(element)
-
-enqueue(10)
+    
+print("-------------------------------")
+push(queue, 10)
 print(queue)
-enqueue(20)
+print("-------------------------------")
+push(queue, 20)
 print(queue)
-enqueue(30)
+print("-------------------------------")
+push(queue, 30)
 print(queue)
-enqueue(40)
+print("-------------------------------")
+push(queue, 40)
 print(queue)
+print("-------------------------------")
